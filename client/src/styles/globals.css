@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-navy: oklch(25% 0.08 250);
+  --color-brand-blue: oklch(50% 0.18 245);
+  --color-brand-mist: oklch(95% 0.02 240);
+  --color-brand-gold: oklch(75% 0.14 75);
+
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", ui-serif, Georgia, serif;
+}
+
+:root {
+  --brand-navy: oklch(25% 0.08 250);
+  --brand-blue: oklch(50% 0.18 245);
+  --brand-mist: oklch(95% 0.02 240);
+  --brand-gold: oklch(75% 0.14 75);
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  background-color: #ffffff;
+  color: oklch(15% 0.05 250);
+  font-family: var(--font-sans);
+  line-height: 1.6;
+}
+
+/* Newspaper-style headings */
+h1, h2, h3 {
+  font-family: var(--font-serif);
+  line-height: 1.2;
+}
+
+/* Focus ring */
+:focus-visible {
+  outline: 2px solid var(--brand-blue);
+  outline-offset: 2px;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: oklch(70% 0.04 250);
+  border-radius: 3px;
+}
